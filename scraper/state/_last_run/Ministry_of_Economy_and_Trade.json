@@ -1,12 +1,12 @@
 {
  "org": "Ministry of Economy and Trade",
- "saved": 1,
- "links_found": 40,
- "attempted": 6,
- "challenges": 5,
+ "saved": 0,
+ "links_found": 20,
+ "attempted": 0,
+ "challenges": 0,
  "fetch_failures": 0,
- "pages": 4,
+ "pages": 2,
  "status": "ok",
  "message": "",
- "finished_at": "2026-12-01T23:31:38.992231+00:00"
+ "finished_at": "2026-12-03T04:39:19.990698+00:00"
 }

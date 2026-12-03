@@ -1,12 +1,12 @@
 {
  "org": "United Nations in Lebanon",
- "saved": 1,
- "links_found": 36,
- "attempted": 1,
+ "saved": 0,
+ "links_found": 24,
+ "attempted": 0,
  "challenges": 0,
  "fetch_failures": 0,
- "pages": 3,
+ "pages": 2,
  "status": "ok",
  "message": "",
- "finished_at": "2026-12-01T23:50:39.273357+00:00"
+ "finished_at": "2026-12-03T04:56:55.499765+00:00"
 }

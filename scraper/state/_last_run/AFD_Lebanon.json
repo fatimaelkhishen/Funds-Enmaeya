@@ -1,12 +1,12 @@
 {
  "org": "Agence Francaise de Developpement - Lebanon",
- "saved": 0,
- "links_found": 21,
- "attempted": 0,
+ "saved": 1,
+ "links_found": 42,
+ "attempted": 1,
  "challenges": 0,
  "fetch_failures": 0,
- "pages": 2,
+ "pages": 3,
  "status": "ok",
  "message": "",
- "finished_at": "2026-12-01T23:23:50.600551+00:00"
+ "finished_at": "2026-12-03T04:31:43.030961+00:00"
 }
