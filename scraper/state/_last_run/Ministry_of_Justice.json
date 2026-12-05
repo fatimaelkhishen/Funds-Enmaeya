@@ -1,12 +1,12 @@
 {
  "org": "Ministry of Justice",
- "saved": 0,
- "links_found": 301,
- "attempted": 0,
+ "saved": 1,
+ "links_found": 302,
+ "attempted": 1,
  "challenges": 0,
  "fetch_failures": 0,
  "pages": 1,
  "status": "ok",
  "message": "",
- "finished_at": "2026-12-04T05:53:42.481205+00:00"
+ "finished_at": "2026-12-05T14:10:43.524300+00:00"
 }
