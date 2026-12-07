@@ -1,12 +1,12 @@
 {
  "org": "Ministry of Agriculture",
- "saved": 0,
- "links_found": 20,
- "attempted": 0,
+ "saved": 3,
+ "links_found": 30,
+ "attempted": 3,
  "challenges": 0,
  "fetch_failures": 0,
- "pages": 2,
+ "pages": 3,
  "status": "ok",
  "message": "",
- "finished_at": "2026-12-06T14:11:13.272035+00:00"
+ "finished_at": "2026-12-07T16:40:51.281177+00:00"
 }
