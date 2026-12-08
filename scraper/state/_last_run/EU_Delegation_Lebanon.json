@@ -1,12 +1,12 @@
 {
  "org": "European Union Delegation to Lebanon",
- "saved": 15,
- "links_found": 70,
- "attempted": 15,
+ "saved": 20,
+ "links_found": 169,
+ "attempted": 20,
  "challenges": 0,
  "fetch_failures": 0,
- "pages": 2,
+ "pages": 5,
  "status": "ok",
  "message": "",
- "finished_at": "2026-12-07T16:37:16.942337+00:00"
+ "finished_at": "2026-12-08T16:12:34.610356+00:00"
 }
