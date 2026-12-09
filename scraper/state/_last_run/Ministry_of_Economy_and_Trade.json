@@ -1,12 +1,12 @@
 {
  "org": "Ministry of Economy and Trade",
  "saved": 0,
- "links_found": 20,
+ "links_found": 0,
  "attempted": 0,
  "challenges": 0,
  "fetch_failures": 0,
- "pages": 2,
- "status": "ok",
- "message": "",
- "finished_at": "2026-12-08T16:16:11.730351+00:00"
+ "pages": 1,
+ "status": "error",
+ "message": "listing page could not be fetched",
+ "finished_at": "2026-12-09T18:47:13.697158+00:00"
 }

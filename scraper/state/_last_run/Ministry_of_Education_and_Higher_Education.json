@@ -1,12 +1,12 @@
 {
  "org": "Ministry of Education and Higher Education",
  "saved": 0,
- "links_found": 30,
+ "links_found": 0,
  "attempted": 0,
  "challenges": 0,
  "fetch_failures": 0,
- "pages": 2,
- "status": "ok",
- "message": "",
- "finished_at": "2026-12-08T16:16:18.218430+00:00"
+ "pages": 1,
+ "status": "error",
+ "message": "listing page could not be fetched",
+ "finished_at": "2026-12-09T18:48:43.908280+00:00"
 }
