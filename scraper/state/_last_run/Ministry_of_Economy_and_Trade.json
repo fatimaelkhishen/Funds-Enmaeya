@@ -3,10 +3,10 @@
  "saved": 0,
  "links_found": 0,
  "attempted": 0,
- "challenges": 0,
+ "challenges": 1,
  "fetch_failures": 0,
  "pages": 1,
- "status": "error",
- "message": "listing page could not be fetched",
- "finished_at": "2026-12-09T18:47:13.697158+00:00"
+ "status": "blocked",
+ "message": "listing page is a bot-challenge/error page",
+ "finished_at": "2026-12-10T20:39:01.530653+00:00"
 }

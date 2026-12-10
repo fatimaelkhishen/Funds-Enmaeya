@@ -1,12 +1,12 @@
 {
  "org": "UNRWA",
- "saved": 1,
- "links_found": 60,
- "attempted": 1,
+ "saved": 0,
+ "links_found": 40,
+ "attempted": 0,
  "challenges": 0,
  "fetch_failures": 0,
- "pages": 3,
+ "pages": 2,
  "status": "ok",
  "message": "",
- "finished_at": "2026-12-09T19:04:54.298209+00:00"
+ "finished_at": "2026-12-10T20:56:03.126650+00:00"
 }

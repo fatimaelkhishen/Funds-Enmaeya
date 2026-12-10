@@ -1,12 +1,12 @@
 {
  "org": "IOM",
- "saved": 3,
- "links_found": 54,
- "attempted": 3,
+ "saved": 0,
+ "links_found": 36,
+ "attempted": 0,
  "challenges": 0,
  "fetch_failures": 0,
- "pages": 3,
+ "pages": 2,
  "status": "ok",
  "message": "",
- "finished_at": "2026-12-09T18:44:05.747366+00:00"
+ "finished_at": "2026-12-10T20:37:45.132542+00:00"
 }
