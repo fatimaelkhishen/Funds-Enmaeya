@@ -6,7 +6,7 @@
  "challenges": 0,
  "fetch_failures": 0,
  "pages": 1,
- "status": "ok",
- "message": "",
- "finished_at": "2026-12-10T20:52:40.952418+00:00"
+ "status": "error",
+ "message": "listing page could not be fetched",
+ "finished_at": "2026-12-11T22:02:58.434620+00:00"
 }
