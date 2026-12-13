@@ -71916,3 +71916,437 @@ Stacktrace:
 2026-12-12 20:42:00,790 [INFO] [World Bank - Lebanon] Saved article 1: Ten Countries Announce New Compacts to Strengthen Health Systems
 2026-12-12 20:42:00,798 [INFO] [World Bank - Lebanon] No further pagination found after 1 page(s).
 2026-12-12 20:42:00,848 [INFO] [World Bank - Lebanon] Done. 1 new article(s) saved to World_Bank_Lebanon.xlsx.
+2026-12-13 19:40:18,770 [INFO] === Agence Francaise de Developpement - Lebanon ===
+2026-12-13 19:40:19,093 [INFO] [Agence Francaise de Developpement - Lebanon] Listing page 1: https://www.afd.fr/en/news?location%5B77%5D=77&words=
+2026-12-13 19:40:19,780 [INFO] [Agence Francaise de Developpement - Lebanon] (static) Found 20 candidate links (0 new).
+2026-12-13 19:40:21,300 [INFO] [Agence Francaise de Developpement - Lebanon] Listing page 2: https://www.afd.fr/en/news?location%5B77%5D=77&words=&page=1
+2026-12-13 19:40:21,737 [INFO] [Agence Francaise de Developpement - Lebanon] (static) Found 2 candidate links (0 new).
+2026-12-13 19:40:21,747 [INFO] [Agence Francaise de Developpement - Lebanon] 2 listing page(s) in a row with nothing new - older pages were already scraped, stopping (incremental mode).
+2026-12-13 19:40:21,757 [INFO] [Agence Francaise de Developpement - Lebanon] Done. 0 new article(s) saved to AFD_Lebanon.xlsx.
+2026-12-13 19:40:22,073 [INFO] === EBRD (click-pagination mode) ===
+2026-12-13 19:40:22,253 [INFO] ====== WebDriver manager ======
+2026-12-13 19:40:22,328 [INFO] Get LATEST chromedriver version for google-chrome
+2026-12-13 19:40:22,424 [INFO] There is no [linux64] chromedriver "158.0.8127.107" for browser google-chrome "158.0.8127" in cache
+2026-12-13 19:40:22,461 [INFO] There is no [linux64] chromedriver "158.0.8127.107" for browser google-chrome "158.0.8127" in cache
+2026-12-13 19:40:22,461 [INFO] Get LATEST chromedriver version for google-chrome
+2026-12-13 19:40:22,567 [INFO] WebDriver version 158.0.8127.107 selected
+2026-12-13 19:40:22,573 [INFO] Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.107/linux64/chromedriver-linux64.zip
+2026-12-13 19:40:22,573 [INFO] About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.107/linux64/chromedriver-linux64.zip
+2026-12-13 19:40:22,632 [INFO] Driver downloading response is 200
+2026-12-13 19:40:22,858 [INFO] Driver has been saved in cache [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107]
+2026-12-13 19:40:34,766 [INFO] [EBRD] Page 1: pager's own active-page indicator -> text='1' data-page='1' class=['active']
+2026-12-13 19:40:34,825 [INFO] [EBRD] Page 1: found 13 candidate links (0 new).
+2026-12-13 19:40:41,513 [INFO] [EBRD] Page 2: pager's own active-page indicator -> text='2' data-page='2' class=['active']
+2026-12-13 19:40:41,570 [INFO] [EBRD] Page 2: found 13 candidate links (0 new).
+2026-12-13 19:40:41,571 [INFO] [EBRD] 2 page(s) in a row with nothing new - stopping (incremental mode).
+2026-12-13 19:40:41,602 [INFO] [EBRD] Done. 0 new article(s) saved to EBRD.xlsx (2 page(s) visited).
+2026-12-13 19:40:41,986 [INFO] === ESCWA ===
+2026-12-13 19:40:42,200 [WARNING] robots.txt at https://www.unescwa.org/robots.txt returned HTTP 403 - treating as unrestricted.
+2026-12-13 19:40:42,222 [INFO] [ESCWA] Listing page 1: https://www.unescwa.org/news
+2026-12-13 19:40:42,260 [WARNING] HTTP 403 for https://www.unescwa.org/news
+2026-12-13 19:40:42,261 [INFO] [www.unescwa.org] Page looks JS-rendered / static fetch was thin for this URL - retrying with headless Chrome.
+2026-12-13 19:40:42,272 [INFO] ====== WebDriver manager ======
+2026-12-13 19:40:42,314 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:40:47,517 [WARNING] [ESCWA] Listing page returned a bot/CAPTCHA/error screen instead of real content: https://www.unescwa.org/news - stopping.
+2026-12-13 19:40:47,554 [INFO] [ESCWA] Done. 0 new article(s) saved to ESCWA.xlsx.
+2026-12-13 19:40:47,918 [INFO] [European Union Delegation to Lebanon] Forcing headless Chrome (Selenium) for this organization, per config.
+2026-12-13 19:40:47,918 [INFO] === European Union Delegation to Lebanon ===
+2026-12-13 19:40:48,173 [INFO] [European Union Delegation to Lebanon] Listing page 1: https://www.eeas.europa.eu/eeas/press-material_en?f%5B0%5D=press_site%3ALebanon&s=203&page=0
+2026-12-13 19:40:48,184 [INFO] ====== WebDriver manager ======
+2026-12-13 19:40:48,222 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:40:53,712 [INFO] [European Union Delegation to Lebanon] (selenium) Found 33 candidate links (2 new).
+2026-12-13 19:40:59,741 [INFO] [European Union Delegation to Lebanon] Saved article 1: Opening remarks by HR/VP Kaja Kallas for the 30th EU-Gulf Cooperation Council mi
+2026-12-13 19:41:05,907 [INFO] [European Union Delegation to Lebanon] Saved article 2: EU Delegation to Kuwait Celebrates the 40th Anniversary of EU-Kuwait Diplomatic 
+2026-12-13 19:41:07,667 [INFO] [European Union Delegation to Lebanon] Listing page 2: https://www.eeas.europa.eu/eeas/press-material_en?page=1
+2026-12-13 19:41:12,305 [INFO] [European Union Delegation to Lebanon] (selenium) Found 32 candidate links (0 new).
+2026-12-13 19:41:14,063 [INFO] [European Union Delegation to Lebanon] Listing page 3: https://www.eeas.europa.eu/eeas/press-material_en?page=2
+2026-12-13 19:41:18,701 [INFO] [European Union Delegation to Lebanon] (selenium) Found 36 candidate links (0 new).
+2026-12-13 19:41:19,017 [INFO] [European Union Delegation to Lebanon] 2 listing page(s) in a row with nothing new - older pages were already scraped, stopping (incremental mode).
+2026-12-13 19:41:19,275 [INFO] [European Union Delegation to Lebanon] Done. 2 new article(s) saved to EU_Delegation_Lebanon.xlsx.
+2026-12-13 19:41:19,795 [INFO] === European Investment Bank (click-pagination mode) ===
+2026-12-13 19:41:20,644 [INFO] ====== WebDriver manager ======
+2026-12-13 19:41:20,679 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:41:28,018 [INFO] [European Investment Bank] Page 1: found 18 candidate links (0 new).
+2026-12-13 19:41:34,904 [INFO] [European Investment Bank] Page 2: found 19 candidate links (0 new).
+2026-12-13 19:41:34,904 [INFO] [European Investment Bank] 2 page(s) in a row with nothing new - stopping (incremental mode).
+2026-12-13 19:41:35,504 [INFO] [European Investment Bank] Done. 0 new article(s) saved to European_Investment_Bank.xlsx (2 page(s) visited).
+2026-12-13 19:41:35,906 [INFO] === FAO Lebanon ===
+2026-12-13 19:41:36,180 [INFO] [FAO Lebanon] Listing page 1: https://www.fao.org/lebanon/news/en/
+2026-12-13 19:41:36,540 [INFO] [www.fao.org] Page looks JS-rendered / static fetch was thin for this URL - retrying with headless Chrome.
+2026-12-13 19:41:36,551 [INFO] ====== WebDriver manager ======
+2026-12-13 19:41:36,588 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:41:41,829 [INFO] [FAO Lebanon] (selenium) Found 21 candidate links (0 new).
+2026-12-13 19:41:43,361 [INFO] [FAO Lebanon] Listing page 2: https://www.fao.org/lebanon/news/11/en?tabInx=0
+2026-12-13 19:41:44,855 [INFO] [www.fao.org] Page looks JS-rendered / static fetch was thin for this URL - retrying with headless Chrome.
+2026-12-13 19:41:49,148 [INFO] [FAO Lebanon] (selenium) Found 21 candidate links (0 new).
+2026-12-13 19:41:49,183 [INFO] [FAO Lebanon] 2 listing page(s) in a row with nothing new - older pages were already scraped, stopping (incremental mode).
+2026-12-13 19:41:49,218 [INFO] [FAO Lebanon] Done. 0 new article(s) saved to FAO_Lebanon.xlsx.
+2026-12-13 19:41:49,612 [INFO] === GIZ Lebanon (custom pager) ===
+2026-12-13 19:41:50,307 [INFO] ====== WebDriver manager ======
+2026-12-13 19:41:50,343 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:41:58,195 [INFO] [GIZ Lebanon] Pager page 1: found 10 link(s) (10 new).
+2026-12-13 19:42:04,813 [INFO] [GIZ Lebanon] Pager page 2: found 10 link(s) (10 new).
+2026-12-13 19:42:11,414 [INFO] [GIZ Lebanon] Pager page 3: found 1 link(s) (1 new).
+2026-12-13 19:42:11,422 [INFO] [GIZ Lebanon] Next-page button is disabled - reached the last page (3).
+2026-12-13 19:42:11,422 [INFO] [GIZ Lebanon] Collected 21 unique project link(s) across all pager pages.
+2026-12-13 19:42:11,428 [INFO] [GIZ Lebanon] Done. 0 new article(s) saved to GIZ_Lebanon.xlsx.
+2026-12-13 19:42:11,834 [INFO] === ILO Lebanon / Arab States (custom pager) ===
+2026-12-13 19:42:11,934 [INFO] [ILO Lebanon / Arab States] Listing page 1: https://www.ilo.org/all-news-for-country?cf0=946
+2026-12-13 19:42:13,249 [INFO] [ILO Lebanon / Arab States] (static) Found 19 candidate links (0 new).
+2026-12-13 19:42:14,821 [INFO] [ILO Lebanon / Arab States] Listing page 2: https://www.ilo.org/all-news-for-country?cf0=946&language%5Ben%5D=en&page=1
+2026-12-13 19:42:16,051 [INFO] [ILO Lebanon / Arab States] (static) Found 20 candidate links (0 new).
+2026-12-13 19:42:17,554 [INFO] [ILO Lebanon / Arab States] Listing page 3: https://www.ilo.org/all-news-for-country?cf0=946&language%5Ben%5D=en&page=2
+2026-12-13 19:42:18,788 [INFO] [ILO Lebanon / Arab States] (static) Found 20 candidate links (0 new).
+2026-12-13 19:42:20,291 [INFO] [ILO Lebanon / Arab States] Listing page 4: https://www.ilo.org/all-news-for-country?cf0=946&language%5Ben%5D=en&page=3
+2026-12-13 19:42:21,633 [INFO] [ILO Lebanon / Arab States] (static) Found 20 candidate links (0 new).
+2026-12-13 19:42:23,136 [INFO] [ILO Lebanon / Arab States] Listing page 5: https://www.ilo.org/all-news-for-country?cf0=946&language%5Ben%5D=en&page=4
+2026-12-13 19:42:24,326 [INFO] [ILO Lebanon / Arab States] (static) Found 20 candidate links (0 new).
+2026-12-13 19:42:25,917 [INFO] [ILO Lebanon / Arab States] Done. 0 new article(s) saved to ILO_Lebanon_Arab_States.xlsx.
+2026-12-13 19:42:26,238 [INFO] === IMF - Lebanon (custom AJAX pager) ===
+2026-12-13 19:42:26,511 [WARNING] robots.txt at https://www.imf.org/robots.txt returned HTTP 403 - treating as unrestricted.
+2026-12-13 19:42:26,536 [INFO] ====== WebDriver manager ======
+2026-12-13 19:42:26,573 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:42:47,588 [INFO] [IMF - Lebanon] Results page 1: found 0 link(s) (0 new).
+2026-12-13 19:42:47,595 [INFO] [IMF - Lebanon] No next-page button found, stopping after 1 page(s).
+2026-12-13 19:42:47,595 [INFO] [IMF - Lebanon] Collected 0 unique document link(s) across all pages.
+2026-12-13 19:42:47,606 [INFO] [IMF - Lebanon] Done. 0 new article(s) saved to IMF_Lebanon.xlsx.
+2026-12-13 19:42:47,958 [INFO] === IOM ===
+2026-12-13 19:42:48,374 [WARNING] robots.txt at https://www.iom.int/robots.txt returned HTTP 403 - treating as unrestricted.
+2026-12-13 19:42:48,418 [INFO] [IOM] Listing page 1: https://www.iom.int/news
+2026-12-13 19:42:48,469 [WARNING] HTTP 403 for https://www.iom.int/news
+2026-12-13 19:42:48,470 [INFO] [www.iom.int] Page looks JS-rendered / static fetch was thin for this URL - retrying with headless Chrome.
+2026-12-13 19:42:48,489 [INFO] ====== WebDriver manager ======
+2026-12-13 19:42:48,531 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:42:54,671 [INFO] [IOM] (selenium) Found 18 candidate links (0 new).
+2026-12-13 19:42:56,276 [INFO] [IOM] Listing page 2: https://www.iom.int/news?page=1
+2026-12-13 19:42:56,330 [WARNING] HTTP 403 for https://www.iom.int/news?page=1
+2026-12-13 19:42:56,330 [INFO] [www.iom.int] Page looks JS-rendered / static fetch was thin for this URL - retrying with headless Chrome.
+2026-12-13 19:43:01,637 [INFO] [IOM] (selenium) Found 18 candidate links (0 new).
+2026-12-13 19:43:01,716 [INFO] [IOM] 2 listing page(s) in a row with nothing new - older pages were already scraped, stopping (incremental mode).
+2026-12-13 19:43:01,795 [INFO] [IOM] Done. 0 new article(s) saved to IOM.xlsx.
+2026-12-13 19:43:02,213 [INFO] === Islamic Development Bank ===
+2026-12-13 19:43:02,765 [INFO] [Islamic Development Bank] Listing page 1: https://www.isdb.org/news
+2026-12-13 19:43:02,909 [INFO] [Islamic Development Bank] (static) Found 10 candidate links (0 new).
+2026-12-13 19:43:04,618 [INFO] [Islamic Development Bank] Listing page 2: https://www.isdb.org/news?page=1
+2026-12-13 19:43:05,268 [INFO] [Islamic Development Bank] (static) Found 10 candidate links (0 new).
+2026-12-13 19:43:05,487 [INFO] [Islamic Development Bank] 2 listing page(s) in a row with nothing new - older pages were already scraped, stopping (incremental mode).
+2026-12-13 19:43:05,709 [INFO] [Islamic Development Bank] Done. 0 new article(s) saved to Islamic_Development_Bank.xlsx.
+2026-12-13 19:43:05,996 [INFO] === Lebanese Presidency ===
+2026-12-13 19:43:06,803 [INFO] [Lebanese Presidency] Listing page 1: https://www.presidency.gov.lb/media
+2026-12-13 19:43:07,489 [INFO] [Lebanese Presidency] (static) Found 15 candidate links (0 new).
+2026-12-13 19:43:09,189 [INFO] [Lebanese Presidency] Listing page 2: https://www.presidency.gov.lb/media?page=2
+2026-12-13 19:43:09,892 [INFO] [Lebanese Presidency] (static) Found 15 candidate links (0 new).
+2026-12-13 19:43:10,093 [INFO] [Lebanese Presidency] 2 listing page(s) in a row with nothing new - older pages were already scraped, stopping (incremental mode).
+2026-12-13 19:43:10,277 [INFO] [Lebanese Presidency] Done. 0 new article(s) saved to Lebanese_Presidency.xlsx.
+2026-12-13 19:43:10,575 [INFO] [Ministry of Agriculture] Selenium fallback disabled for this organization, per config - always using the plain static fetch, even if it looks thin.
+2026-12-13 19:43:10,576 [INFO] === Ministry of Agriculture ===
+2026-12-13 19:43:12,683 [INFO] [Ministry of Agriculture] Listing page 1: http://www.agriculture.gov.lb/Media/News
+2026-12-13 19:43:15,584 [INFO] [Ministry of Agriculture] (static) Found 10 candidate links (1 new).
+2026-12-13 19:43:20,304 [INFO] [Ministry of Agriculture] Saved article 1: وزارة الزراعة تنشر متوسط أسعار الجملة والتجزئة للحوم والخضار والفاكهة والحليب من
+2026-12-13 19:43:23,078 [INFO] [Ministry of Agriculture] Listing page 2: http://www.agriculture.gov.lb/Media/News?page=2
+2026-12-13 19:43:24,706 [INFO] [Ministry of Agriculture] (static) Found 10 candidate links (0 new).
+2026-12-13 19:43:27,410 [INFO] [Ministry of Agriculture] Listing page 3: http://www.agriculture.gov.lb/Media/News?page=3
+2026-12-13 19:43:29,036 [INFO] [Ministry of Agriculture] (static) Found 10 candidate links (0 new).
+2026-12-13 19:43:30,215 [INFO] [Ministry of Agriculture] 2 listing page(s) in a row with nothing new - older pages were already scraped, stopping (incremental mode).
+2026-12-13 19:43:31,403 [INFO] [Ministry of Agriculture] Done. 1 new article(s) saved to Ministry_of_Agriculture.xlsx.
+2026-12-13 19:43:32,302 [INFO] === Ministry of Culture (custom AJAX-endpoint pager driver) ===
+2026-12-13 19:43:34,353 [INFO] [Ministry of Culture] Page 0: 12 link(s). Last page reported as 74.
+2026-12-13 19:43:36,150 [INFO] [Ministry of Culture] Page 1: 12 link(s) (12 new).
+2026-12-13 19:43:37,928 [INFO] [Ministry of Culture] Page 2: 12 link(s) (12 new).
+2026-12-13 19:43:39,693 [INFO] [Ministry of Culture] Page 3: 12 link(s) (12 new).
+2026-12-13 19:43:41,491 [INFO] [Ministry of Culture] Page 4: 12 link(s) (12 new).
+2026-12-13 19:43:41,491 [INFO] [Ministry of Culture] Collected 60 unique news link(s) across all pages.
+2026-12-13 19:43:41,562 [INFO] [Ministry of Culture] Done. 0 new article(s) saved to Ministry_of_Culture.xlsx.
+2026-12-13 19:43:41,841 [INFO] === Ministry of Economy and Trade ===
+2026-12-13 19:43:44,113 [INFO] [Ministry of Economy and Trade] Listing page 1: https://economy.gov.lb/ar/news
+2026-12-13 19:43:45,998 [WARNING] HTTP 404 for https://economy.gov.lb/ar/news
+2026-12-13 19:43:45,998 [INFO] [economy.gov.lb] Page looks JS-rendered / static fetch was thin for this URL - retrying with headless Chrome.
+2026-12-13 19:43:46,010 [INFO] ====== WebDriver manager ======
+2026-12-13 19:43:46,046 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:43:53,627 [WARNING] [Ministry of Economy and Trade] Listing page returned a bot/CAPTCHA/error screen instead of real content: https://economy.gov.lb/ar/news - stopping.
+2026-12-13 19:43:53,656 [INFO] [Ministry of Economy and Trade] Done. 0 new article(s) saved to Ministry_of_Economy_and_Trade.xlsx.
+2026-12-13 19:43:54,040 [INFO] === Ministry of Education and Higher Education ===
+2026-12-13 19:43:56,119 [INFO] [Ministry of Education and Higher Education] Listing page 1: https://www.mehe.gov.lb/ar/media-center/news
+2026-12-13 19:44:17,800 [WARNING] HTTP 500 for https://www.mehe.gov.lb/ar/media-center/news (attempt 1/3)
+2026-12-13 19:44:41,841 [WARNING] HTTP 500 for https://www.mehe.gov.lb/ar/media-center/news (attempt 2/3)
+2026-12-13 19:45:06,054 [WARNING] HTTP 500 for https://www.mehe.gov.lb/ar/media-center/news (attempt 3/3) - giving up after retries
+2026-12-13 19:45:06,055 [INFO] [www.mehe.gov.lb] Page looks JS-rendered / static fetch was thin for this URL - retrying with headless Chrome.
+2026-12-13 19:45:06,066 [INFO] ====== WebDriver manager ======
+2026-12-13 19:45:06,101 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:45:11,284 [WARNING] [Ministry of Education and Higher Education] Listing page returned a bot/CAPTCHA/error screen instead of real content: https://www.mehe.gov.lb/ar/media-center/news - stopping.
+2026-12-13 19:45:11,414 [INFO] [Ministry of Education and Higher Education] Done. 0 new article(s) saved to Ministry_of_Education_and_Higher_Education.xlsx.
+2026-12-13 19:45:11,797 [INFO] === Ministry of Energy and Water (click-pagination mode) ===
+2026-12-13 19:45:12,544 [INFO] ====== WebDriver manager ======
+2026-12-13 19:45:12,580 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:45:17,417 [INFO] [Ministry of Energy and Water] Page 1: found 20 candidate links (0 new).
+2026-12-13 19:45:23,036 [INFO] [Ministry of Energy and Water] Page 2: found 27 candidate links (0 new).
+2026-12-13 19:45:23,037 [INFO] [Ministry of Energy and Water] 2 page(s) in a row with nothing new - stopping (incremental mode).
+2026-12-13 19:45:23,099 [INFO] [Ministry of Energy and Water] Done. 0 new article(s) saved to Ministry_of_Energy_and_Water.xlsx (2 page(s) visited).
+2026-12-13 19:45:23,442 [INFO] === Ministry of Environment ===
+2026-12-13 19:45:24,133 [INFO] [Ministry of Environment] Listing page 1: https://moe.gov.lb/للحصول-على-المعلومات/الاخبار-والنشاطات.aspx
+2026-12-13 19:45:25,531 [INFO] [Ministry of Environment] (static) Found 9 candidate links (0 new).
+2026-12-13 19:45:27,041 [INFO] [Ministry of Environment] No further pagination found after 1 page(s).
+2026-12-13 19:45:27,047 [INFO] [Ministry of Environment] Done. 0 new article(s) saved to Ministry_of_Environment.xlsx.
+2026-12-13 19:45:27,321 [INFO] [Ministry of Finance] Selenium fallback disabled for this organization, per config - always using the plain static fetch, even if it looks thin.
+2026-12-13 19:45:27,321 [INFO] === Ministry of Finance ===
+2026-12-13 19:45:29,574 [INFO] [Ministry of Finance] Listing page 1: https://www.finance.gov.lb/ar-lb
+2026-12-13 19:45:39,427 [INFO] [Ministry of Finance] extract_candidate_links: container=whole page (no main/article/#content found), <article> tags on page=0, <a href> in container=1, <a href> in whole page=1.
+2026-12-13 19:45:39,427 [INFO] [Ministry of Finance] Only 1 link(s) anywhere on the page - title='MOF', surviving href(s)=['/amrPNPUs_OuoVIDLKSGC3Lo2HXgtr-K6q85eevhuhJ8=.html'], body starts: 'MOF amrPNPUs_OuoVIDLKSGC3Lo2HXgtr-K6q85eevhuhJ8=.html'
+2026-12-13 19:45:39,428 [INFO] [Ministry of Finance] (static) Found 0 candidate links (0 new).
+2026-12-13 19:45:40,988 [INFO] [Ministry of Finance] No further pagination found after 1 page(s).
+2026-12-13 19:45:41,025 [INFO] [Ministry of Finance] Done. 0 new article(s) saved to Ministry_of_Finance.xlsx.
+2026-12-13 19:45:41,376 [INFO] === Ministry of Foreign Affairs and Emigrants (click-pagination mode) ===
+2026-12-13 19:45:51,909 [INFO] ====== WebDriver manager ======
+2026-12-13 19:45:51,946 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:49:52,508 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPConnectionPool(host='localhost', port=44189): Read timed out. (read timeout=120)")': /session/2b2c9bb8923b8e88316efe5c88df8bfe
+2026-12-13 19:50:52,729 [INFO] [Ministry of Industry] Selenium fallback disabled for this organization, per config - always using the plain static fetch, even if it looks thin.
+2026-12-13 19:50:52,729 [INFO] === Ministry of Industry ===
+2026-12-13 19:50:54,104 [INFO] [Ministry of Industry] Listing page 1: http://www.industry.gov.lb/Media/News
+2026-12-13 19:50:56,884 [INFO] [Ministry of Industry] (static) Found 8 candidate links (0 new).
+2026-12-13 19:50:58,468 [INFO] [Ministry of Industry] No further pagination found after 1 page(s).
+2026-12-13 19:50:58,548 [INFO] [Ministry of Industry] Done. 0 new article(s) saved to Ministry_of_Industry.xlsx.
+2026-12-13 19:50:58,864 [INFO] === Ministry of Interior and Municipalities ===
+2026-12-13 19:51:00,167 [INFO] [Ministry of Interior and Municipalities] Listing page 1: https://moim.gov.lb/latest-news/
+2026-12-13 19:51:01,498 [INFO] [Ministry of Interior and Municipalities] (static) Found 16 candidate links (0 new).
+2026-12-13 19:51:03,036 [INFO] [Ministry of Interior and Municipalities] Listing page 2: https://moim.gov.lb/latest-news/page/2/
+2026-12-13 19:51:04,134 [INFO] [Ministry of Interior and Municipalities] (static) Found 15 candidate links (0 new).
+2026-12-13 19:51:04,166 [INFO] [Ministry of Interior and Municipalities] 2 listing page(s) in a row with nothing new - older pages were already scraped, stopping (incremental mode).
+2026-12-13 19:51:04,199 [INFO] [Ministry of Interior and Municipalities] Done. 0 new article(s) saved to Ministry_of_Interior_and_Municipalities.xlsx.
+2026-12-13 19:51:04,508 [INFO] === Ministry of Justice ===
+2026-12-13 19:51:04,744 [INFO] [Ministry of Justice] Listing page 1: https://www.justice.gov.lb/index.php/news-announcements/2
+2026-12-13 19:51:05,535 [INFO] [www.justice.gov.lb] Page looks JS-rendered / static fetch was thin for this URL - retrying with headless Chrome.
+2026-12-13 19:51:05,546 [INFO] ====== WebDriver manager ======
+2026-12-13 19:51:05,582 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:51:10,911 [INFO] [Ministry of Justice] extract_candidate_links: container=whole page (no main/article/#content found), <article> tags on page=0, <a href> in container=5, <a href> in whole page=5.
+2026-12-13 19:51:10,912 [INFO] [Ministry of Justice]   container link: href='https://www.justice.gov.lb/index.php/1' text='EN' -> REJECTED (no detail-path match AND no headline match AND no read-more-text match AND no self-URL-as-text match (text_len=2, in_heading=False, parent_tags=['div', 'div', 'div', 'div']))
+2026-12-13 19:51:10,912 [INFO] [Ministry of Justice]   container link: href='https://www.justice.gov.lb/index.php/3' text='FR' -> REJECTED (no detail-path match AND no headline match AND no read-more-text match AND no self-URL-as-text match (text_len=2, in_heading=False, parent_tags=['div', 'div', 'div', 'div']))
+2026-12-13 19:51:10,912 [INFO] [Ministry of Justice]   container link: href='https://www.justice.gov.lb/index.php/2' text='عربي' -> REJECTED (no detail-path match AND no headline match AND no read-more-text match AND no self-URL-as-text match (text_len=4, in_heading=False, parent_tags=['div', 'div', 'div', 'div']))
+2026-12-13 19:51:10,912 [INFO] [Ministry of Justice]   container link: href='https://www.justice.gov.lb/index.php/2' text='' -> REJECTED (no detail-path match AND no headline match AND no read-more-text match AND no self-URL-as-text match (text_len=0, in_heading=False, parent_tags=['div', 'div', 'div', 'div']))
+2026-12-13 19:51:10,912 [INFO] [Ministry of Justice]   container link: href='https://www.justice.gov.lb/index.php/2' text='' -> REJECTED (no detail-path match AND no headline match AND no read-more-text match AND no self-URL-as-text match (text_len=0, in_heading=False, parent_tags=['div', 'div', 'div', 'div']))
+2026-12-13 19:51:10,912 [INFO] [Ministry of Justice] (selenium) Found 0 candidate links (0 new).
+2026-12-13 19:51:12,510 [INFO] [Ministry of Justice] No further pagination found after 1 page(s).
+2026-12-13 19:51:12,608 [INFO] [Ministry of Justice] Done. 0 new article(s) saved to Ministry_of_Justice.xlsx.
+2026-12-13 19:51:12,988 [INFO] === Ministry of Labor ===
+2026-12-13 19:51:13,668 [WARNING] robots.txt at https://www.labor.gov.lb/robots.txt returned HTTP 403 - treating as unrestricted.
+2026-12-13 19:51:13,672 [INFO] [Ministry of Labor] Listing page 1: https://www.labor.gov.lb/AllNews.aspx?pub=1
+2026-12-13 19:51:13,717 [WARNING] HTTP 403 for https://www.labor.gov.lb/AllNews.aspx?pub=1
+2026-12-13 19:51:13,717 [INFO] [www.labor.gov.lb] Page looks JS-rendered / static fetch was thin for this URL - retrying with headless Chrome.
+2026-12-13 19:51:13,729 [INFO] ====== WebDriver manager ======
+2026-12-13 19:51:13,765 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:51:18,229 [WARNING] [Ministry of Labor] Listing page returned a bot/CAPTCHA/error screen instead of real content: https://www.labor.gov.lb/AllNews.aspx?pub=1 - stopping.
+2026-12-13 19:51:18,234 [INFO] [Ministry of Labor] Done. 0 new article(s) saved to Ministry_of_Labor.xlsx.
+2026-12-13 19:51:18,622 [INFO] === Ministry of Public Health ===
+2026-12-13 19:51:20,777 [INFO] [Ministry of Public Health] Listing page 1: https://www.moph.gov.lb/ar/Media/news
+2026-12-13 19:51:23,672 [INFO] [Ministry of Public Health] (static) Found 9 candidate links (0 new).
+2026-12-13 19:51:28,674 [INFO] [Ministry of Public Health] Listing page 2: https://www.moph.gov.lb/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A?page=2
+2026-12-13 19:51:30,610 [INFO] [Ministry of Public Health] (static) Found 9 candidate links (0 new).
+2026-12-13 19:51:34,052 [INFO] [Ministry of Public Health] 2 listing page(s) in a row with nothing new - older pages were already scraped, stopping (incremental mode).
+2026-12-13 19:51:37,499 [INFO] [Ministry of Public Health] Done. 0 new article(s) saved to Ministry_of_Public_Health.xlsx.
+2026-12-13 19:51:37,828 [INFO] [Ministry of Public Works and Transport] Selenium fallback disabled for this organization, per config - always using the plain static fetch, even if it looks thin.
+2026-12-13 19:51:37,829 [INFO] === Ministry of Public Works and Transport ===
+2026-12-13 19:51:38,621 [INFO] [Ministry of Public Works and Transport] Listing page 1: http://www.mopw.gov.lb/Media/News
+2026-12-13 19:51:39,340 [INFO] [Ministry of Public Works and Transport] (static) Found 1 candidate links (0 new).
+2026-12-13 19:51:40,851 [INFO] [Ministry of Public Works and Transport] No further pagination found after 1 page(s).
+2026-12-13 19:51:40,851 [INFO] [Ministry of Public Works and Transport] Listing page 1: http://www.mopw.gov.lb/media/news-(1)
+2026-12-13 19:51:41,535 [INFO] [Ministry of Public Works and Transport] (static) Found 10 candidate links (0 new).
+2026-12-13 19:51:43,046 [INFO] [Ministry of Public Works and Transport] Listing page 2: http://www.mopw.gov.lb/media/news-(1)?page=2
+2026-12-13 19:51:43,699 [INFO] [Ministry of Public Works and Transport] (static) Found 10 candidate links (0 new).
+2026-12-13 19:51:43,707 [INFO] [Ministry of Public Works and Transport] 2 listing page(s) in a row with nothing new - older pages were already scraped, stopping (incremental mode).
+2026-12-13 19:51:43,707 [INFO] [Ministry of Public Works and Transport] Listing page 1: http://www.mopw.gov.lb/media/news-(2)
+2026-12-13 19:51:44,295 [INFO] [Ministry of Public Works and Transport] (static) Found 10 candidate links (0 new).
+2026-12-13 19:51:45,805 [INFO] [Ministry of Public Works and Transport] Listing page 2: http://www.mopw.gov.lb/media/news-(2)?page=2
+2026-12-13 19:51:46,312 [INFO] [Ministry of Public Works and Transport] (static) Found 2 candidate links (0 new).
+2026-12-13 19:51:46,320 [INFO] [Ministry of Public Works and Transport] 2 listing page(s) in a row with nothing new - older pages were already scraped, stopping (incremental mode).
+2026-12-13 19:51:46,328 [INFO] [Ministry of Public Works and Transport] Done. 0 new article(s) saved to Ministry_of_Public_Works_and_Transport.xlsx.
+2026-12-13 19:51:46,619 [INFO] === Ministry of Social Affairs ===
+2026-12-13 19:51:57,768 [INFO] [Ministry of Social Affairs] Listing page 1: https://www.socialaffairs.gov.lb/news
+2026-12-13 19:52:18,227 [WARNING] Request error (1/3) for https://www.socialaffairs.gov.lb/news: HTTPSConnectionPool(host='www.socialaffairs.gov.lb', port=443): Max retries exceeded with url: /news (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.socialaffairs.gov.lb', port=443) at 0x75c57538b350>, 'Connection to www.socialaffairs.gov.lb timed out. (connect timeout=20)'))
+2026-12-13 19:52:40,278 [WARNING] Request error (2/3) for https://www.socialaffairs.gov.lb/news: HTTPSConnectionPool(host='www.socialaffairs.gov.lb', port=443): Max retries exceeded with url: /news (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.socialaffairs.gov.lb', port=443) at 0x75c574df1110>, 'Connection to www.socialaffairs.gov.lb timed out. (connect timeout=20)'))
+2026-12-13 19:53:02,991 [WARNING] Request error (3/3) for https://www.socialaffairs.gov.lb/news: HTTPSConnectionPool(host='www.socialaffairs.gov.lb', port=443): Max retries exceeded with url: /news (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.socialaffairs.gov.lb', port=443) at 0x75c57505b150>, 'Connection to www.socialaffairs.gov.lb timed out. (connect timeout=20)'))
+2026-12-13 19:53:04,991 [INFO] [www.socialaffairs.gov.lb] Page looks JS-rendered / static fetch was thin for this URL - retrying with headless Chrome.
+2026-12-13 19:53:05,013 [INFO] ====== WebDriver manager ======
+2026-12-13 19:53:05,049 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:55:05,450 [WARNING] Selenium fetch failed for https://www.socialaffairs.gov.lb/news: HTTPConnectionPool(host='localhost', port=59753): Read timed out. (read timeout=120)
+2026-12-13 19:55:05,450 [WARNING] [Ministry of Social Affairs] Could not fetch listing page (even with Selenium fallback), stopping.
+2026-12-13 19:55:06,661 [INFO] [Ministry of Social Affairs] Done. 0 new article(s) saved to Ministry_of_Social_Affairs.xlsx.
+2026-12-13 19:57:06,758 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPConnectionPool(host='localhost', port=59753): Read timed out. (read timeout=120)")': /session/1c9d8b6d1c224c0829de9761bd5b8884
+2026-12-13 19:58:05,783 [INFO] === Ministry of Telecommunications / TRA (custom GridView pager driver) ===
+2026-12-13 19:58:07,640 [INFO] ====== WebDriver manager ======
+2026-12-13 19:58:07,676 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:58:09,469 [INFO] [Ministry of Telecommunications / TRA] Page 1: 11 link(s).
+2026-12-13 19:58:15,020 [INFO] [Ministry of Telecommunications / TRA] Page 2: 18 link(s) total (7 new).
+2026-12-13 19:58:20,556 [INFO] [Ministry of Telecommunications / TRA] Page 3: 24 link(s) total (6 new).
+2026-12-13 19:58:26,092 [INFO] [Ministry of Telecommunications / TRA] Page 4: 30 link(s) total (6 new).
+2026-12-13 19:58:31,630 [INFO] [Ministry of Telecommunications / TRA] Page 5: 37 link(s) total (7 new).
+2026-12-13 19:58:31,630 [INFO] [Ministry of Telecommunications / TRA] Collected 37 unique news link(s).
+2026-12-13 19:58:31,652 [INFO] [Ministry of Telecommunications / TRA] Done. 0 new article(s) saved to Ministry_of_Telecommunications_TRA.xlsx.
+2026-12-13 19:58:32,065 [INFO] === Ministry of Tourism ===
+2026-12-13 19:58:33,498 [INFO] [Ministry of Tourism] Listing page 1: https://mot.gov.lb/en/news/
+2026-12-13 19:58:34,490 [INFO] [mot.gov.lb] Page looks JS-rendered / static fetch was thin for this URL - retrying with headless Chrome.
+2026-12-13 19:58:34,501 [INFO] ====== WebDriver manager ======
+2026-12-13 19:58:34,537 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:58:40,303 [INFO] [Ministry of Tourism] extract_candidate_links: container=whole page (no main/article/#content found), <article> tags on page=0, <a href> in container=23, <a href> in whole page=23.
+2026-12-13 19:58:40,303 [INFO] [Ministry of Tourism]   container link: href='#menu-left-menu' text='Skip to navigation' -> REJECTED (normalize_url->None (mailto/tel/javascript/#/empty))
+2026-12-13 19:58:40,303 [INFO] [Ministry of Tourism]   container link: href='#main-content' text='Skip to main content' -> REJECTED (normalize_url->None (mailto/tel/javascript/#/empty))
+2026-12-13 19:58:40,303 [INFO] [Ministry of Tourism]   container link: href='#' text='' -> REJECTED (normalize_url->None (mailto/tel/javascript/#/empty))
+2026-12-13 19:58:40,303 [INFO] [Ministry of Tourism]   container link: href='#' text='Close' -> REJECTED (normalize_url->None (mailto/tel/javascript/#/empty))
+2026-12-13 19:58:40,303 [INFO] [Ministry of Tourism]   container link: href='https://mot.gov.lb/en/' text='Home' -> REJECTED (no detail-path match AND no headline match AND no read-more-text match AND no self-URL-as-text match (text_len=4, in_heading=False, parent_tags=['li', 'ul', 'div', 'body']))
+2026-12-13 19:58:40,304 [INFO] [Ministry of Tourism]   container link: href='https://www.nna-leb.gov.lb/ar/%D9%85%D8%AA%D9%81%D8%B1%D9%82%D8%A7%D8%AA/823269/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%B9%D9%86-%D8%A7%D9%84%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%AA%D9%82%D8%B5-%D9%8A-%D8%A7%D9%84%D8%A3%D8%B6%D8%B1' text='Jeita Grotto Report' -> REJECTED (different domain)
+2026-12-13 19:58:40,304 [INFO] [Ministry of Tourism]   container link: href='https://mot.gov.lb/en/the-ministry/' text='The Ministry' -> REJECTED (no detail-path match AND no headline match AND no read-more-text match AND no self-URL-as-text match (text_len=12, in_heading=False, parent_tags=['li', 'ul', 'div', 'body']))
+2026-12-13 19:58:40,304 [INFO] [Ministry of Tourism]   container link: href='#' text='Back' -> REJECTED (normalize_url->None (mailto/tel/javascript/#/empty))
+2026-12-13 19:58:40,304 [INFO] [Ministry of Tourism]   container link: href='https://mot.gov.lb/en/the-ministry/' text='About' -> REJECTED (no detail-path match AND no headline match AND no read-more-text match AND no self-URL-as-text match (text_len=5, in_heading=False, parent_tags=['li', 'ul', 'li', 'ul']))
+2026-12-13 19:58:40,304 [INFO] [Ministry of Tourism]   container link: href='https://mot.gov.lb/en/ministers/' text='Ministers' -> REJECTED (no detail-path match AND no headline match AND no read-more-text match AND no self-URL-as-text match (text_len=9, in_heading=False, parent_tags=['li', 'ul', 'li', 'ul']))
+2026-12-13 19:58:40,304 [INFO] [Ministry of Tourism]   container link: href='https://mot.gov.lb/en/locations/' text='Locations' -> REJECTED (no detail-path match AND no headline match AND no read-more-text match AND no self-URL-as-text match (text_len=9, in_heading=False, parent_tags=['li', 'ul', 'li', 'ul']))
+2026-12-13 19:58:40,304 [INFO] [Ministry of Tourism]   container link: href='https://mot.gov.lb/en/administrative-transactions/' text='Administrative Transactions' -> REJECTED (no detail-path match AND no headline match AND no read-more-text match AND no self-URL-as-text match (text_len=27, in_heading=False, parent_tags=['li', 'ul', 'div', 'body']))
+2026-12-13 19:58:40,304 [INFO] [Ministry of Tourism]   container link: href='https://mot.gov.lb/en/explore-lebanon/' text='Explore Lebanon' -> REJECTED (no detail-path match AND no headline match AND no read-more-text match AND no self-URL-as-text match (text_len=15, in_heading=False, parent_tags=['li', 'ul', 'div', 'body']))
+2026-12-13 19:58:40,304 [INFO] [Ministry of Tourism]   container link: href='#' text='Back' -> REJECTED (normalize_url->None (mailto/tel/javascript/#/empty))
+2026-12-13 19:58:40,304 [INFO] [Ministry of Tourism]   container link: href='https://mot.gov.lb/en/explore-lebanon/' text='Explore Lebanon' -> REJECTED (no detail-path match AND no headline match AND no read-more-text match AND no self-URL-as-text match (text_len=15, in_heading=False, parent_tags=['li', 'ul', 'li', 'ul']))
+2026-12-13 19:58:40,305 [INFO] [Ministry of Tourism]   container link: href='https://mot.gov.lb/en/map/' text='Map' -> REJECTED (no detail-path match AND no headline match AND no read-more-text match AND no self-URL-as-text match (text_len=3, in_heading=False, parent_tags=['li', 'ul', 'li', 'ul']))
+2026-12-13 19:58:40,305 [INFO] [Ministry of Tourism]   container link: href='https://mot.gov.lb/en/discover-cities-villages/' text='Discover Listed Sites' -> REJECTED (no detail-path match AND no headline match AND no read-more-text match AND no self-URL-as-text match (text_len=21, in_heading=False, parent_tags=['li', 'ul', 'li', 'ul']))
+2026-12-13 19:58:40,305 [INFO] [Ministry of Tourism]   container link: href='https://mot.gov.lb/en/events/' text='Events' -> REJECTED (no detail-path match AND no headline match AND no read-more-text match AND no self-URL-as-text match (text_len=6, in_heading=False, parent_tags=['li', 'ul', 'div', 'body']))
+2026-12-13 19:58:40,305 [INFO] [Ministry of Tourism]   container link: href='https://mot.gov.lb/en/news/' text='News' -> REJECTED (same path as listing page)
+2026-12-13 19:58:40,305 [INFO] [Ministry of Tourism]   container link: href='https://mot.gov.lb/en/gallery/' text='Gallery' -> REJECTED (no detail-path match AND no headline match AND no read-more-text match AND no self-URL-as-text match (text_len=7, in_heading=False, parent_tags=['li', 'ul', 'div', 'body']))
+2026-12-13 19:58:40,305 [INFO] [Ministry of Tourism]   container link: href='https://mot.gov.lb/en/authorities-amp-syndicates/' text='Authorities & Syndicates' -> REJECTED (no detail-path match AND no headline match AND no read-more-text match AND no self-URL-as-text match (text_len=24, in_heading=False, parent_tags=['li', 'ul', 'div', 'body']))
+2026-12-13 19:58:40,305 [INFO] [Ministry of Tourism]   container link: href='https://mot.gov.lb/en/lebanon-in-the-world/' text='Lebanon in the World' -> REJECTED (no detail-path match AND no headline match AND no read-more-text match AND no self-URL-as-text match (text_len=20, in_heading=False, parent_tags=['li', 'ul', 'div', 'body']))
+2026-12-13 19:58:40,305 [INFO] [Ministry of Tourism]   container link: href='https://mot.gov.lb/en/contact-us/' text='Contact Us' -> REJECTED (no detail-path match AND no headline match AND no read-more-text match AND no self-URL-as-text match (text_len=10, in_heading=False, parent_tags=['li', 'ul', 'div', 'body']))
+2026-12-13 19:58:40,306 [INFO] [Ministry of Tourism] (selenium) Found 0 candidate links (0 new).
+2026-12-13 19:58:41,814 [INFO] [Ministry of Tourism] No further pagination found after 1 page(s).
+2026-12-13 19:58:41,818 [INFO] [Ministry of Tourism] Done. 0 new article(s) saved to Ministry_of_Tourism.xlsx.
+2026-12-13 19:58:42,210 [INFO] === National News Agency - Ministry of Information (click-pagination mode) ===
+2026-12-13 19:58:42,642 [WARNING] robots.txt at https://www.nna-leb.gov.lb/robots.txt returned HTTP 403 - treating as unrestricted.
+2026-12-13 19:58:43,380 [INFO] ====== WebDriver manager ======
+2026-12-13 19:58:43,416 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:58:48,047 [WARNING] [National News Agency - Ministry of Information] Bot/CAPTCHA challenge encountered, stopping.
+2026-12-13 19:58:49,562 [INFO] [National News Agency - Ministry of Information] Done. 0 new article(s) saved to National_News_Agency.xlsx (1 page(s) visited).
+2026-12-13 19:58:49,958 [INFO] === ReliefWeb / OCHA ===
+2026-12-13 19:58:50,331 [INFO] [ReliefWeb / OCHA] Listing page 1: https://reliefweb.int/updates?list=Lebanon%20Updates&advanced-search=%28PC137%29
+2026-12-13 19:58:50,823 [INFO] [ReliefWeb / OCHA] (static) Found 20 candidate links (0 new).
+2026-12-13 19:58:52,883 [INFO] [ReliefWeb / OCHA] Listing page 2: https://reliefweb.int/updates?advanced-search=%28PC137%29&list=Lebanon%20Updates&page=1
+2026-12-13 19:58:53,392 [INFO] [ReliefWeb / OCHA] (static) Found 20 candidate links (0 new).
+2026-12-13 19:58:53,961 [INFO] [ReliefWeb / OCHA] 2 listing page(s) in a row with nothing new - older pages were already scraped, stopping (incremental mode).
+2026-12-13 19:58:54,533 [INFO] [ReliefWeb / OCHA] Done. 0 new article(s) saved to ReliefWeb_OCHA.xlsx.
+2026-12-13 19:58:54,838 [INFO] === UNDP Lebanon (click-pagination mode) ===
+2026-12-13 19:58:55,122 [INFO] ====== WebDriver manager ======
+2026-12-13 19:58:55,157 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:59:01,038 [INFO] [UNDP Lebanon] Page 1: found 9 candidate links (0 new).
+2026-12-13 19:59:07,889 [INFO] [UNDP Lebanon] Page 2: found 18 candidate links (0 new).
+2026-12-13 19:59:07,889 [INFO] [UNDP Lebanon] 2 page(s) in a row with nothing new - stopping (incremental mode).
+2026-12-13 19:59:07,960 [INFO] [UNDP Lebanon] Done. 0 new article(s) saved to UNDP_Lebanon.xlsx (2 page(s) visited).
+2026-12-13 19:59:08,345 [INFO] === UNESCO Lebanon (click-pagination mode) ===
+2026-12-13 19:59:09,539 [INFO] ====== WebDriver manager ======
+2026-12-13 19:59:09,575 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:59:16,330 [INFO] [UNESCO Lebanon] Page 1: found 37 candidate links (1 new).
+2026-12-13 19:59:17,831 [INFO] ====== WebDriver manager ======
+2026-12-13 19:59:17,878 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:59:17,962 [ERROR] Could not start a second Selenium/Chrome browser for article fetches (Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x56c86d66387a <unknown>
+#1 0x56c86ce4ef75 <unknown>
+#2 0x56c86ce7e23a <unknown>
+#3 0x56c86ce7c359 <unknown>
+#4 0x56c86cebdb33 <unknown>
+#5 0x56c86ce87147 <unknown>
+#6 0x56c86ce8645e <unknown>
+#7 0x56c86ce86f31 <unknown>
+#8 0x56c86d6251ac <unknown>
+#9 0x56c86d6239eb <unknown>
+#10 0x56c86d60e6d8 <unknown>
+#11 0x56c86d62461a <unknown>
+#12 0x56c86d5f6fb9 <unknown>
+#13 0x56c86d64cff8 <unknown>
+#14 0x56c86d64d195 <unknown>
+#15 0x56c86d662142 <unknown>
+#16 0x76bab74abdeb <unknown>
+#17 0x76bab753f4dc <unknown>
+).
+2026-12-13 19:59:22,357 [INFO] [UNESCO Lebanon] Saved article 1: Are universities ready for the age of artificial intelligence?
+2026-12-13 19:59:29,038 [INFO] [UNESCO Lebanon] Page 2: found 41 candidate links (0 new).
+2026-12-13 19:59:35,708 [INFO] [UNESCO Lebanon] Page 3: found 45 candidate links (0 new).
+2026-12-13 19:59:35,708 [INFO] [UNESCO Lebanon] 2 page(s) in a row with nothing new - stopping (incremental mode).
+2026-12-13 19:59:36,099 [INFO] [UNESCO Lebanon] Done. 1 new article(s) saved to UNESCO_Lebanon.xlsx (3 page(s) visited).
+2026-12-13 19:59:36,660 [INFO] === UNFPA ===
+2026-12-13 19:59:36,914 [INFO] [UNFPA] Listing page 1: https://www.unfpa.org/news
+2026-12-13 19:59:37,145 [INFO] [UNFPA] (static) Found 12 candidate links (0 new).
+2026-12-13 19:59:38,765 [INFO] [UNFPA] Listing page 2: https://www.unfpa.org/news?page=1
+2026-12-13 19:59:41,860 [INFO] [UNFPA] (static) Found 12 candidate links (0 new).
+2026-12-13 19:59:41,984 [INFO] [UNFPA] 2 listing page(s) in a row with nothing new - older pages were already scraped, stopping (incremental mode).
+2026-12-13 19:59:42,104 [INFO] [UNFPA] Done. 0 new article(s) saved to UNFPA.xlsx.
+2026-12-13 19:59:42,390 [INFO] === UNHCR Lebanon (click-pagination mode) ===
+2026-12-13 19:59:42,665 [INFO] ====== WebDriver manager ======
+2026-12-13 19:59:42,701 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:59:47,380 [WARNING] [UNHCR Lebanon] Bot/CAPTCHA challenge encountered, stopping.
+2026-12-13 19:59:47,396 [INFO] [UNHCR Lebanon] Done. 0 new article(s) saved to UNHCR_Lebanon.xlsx (1 page(s) visited).
+2026-12-13 19:59:47,775 [INFO] === UNICEF Lebanon (custom 'load more' driver) ===
+2026-12-13 19:59:48,011 [INFO] ====== WebDriver manager ======
+2026-12-13 19:59:48,047 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:59:49,356 [INFO] [UNICEF Lebanon] Initial batch: 14 link(s).
+2026-12-13 19:59:49,487 [INFO] [UNICEF Lebanon] 'Load more items' button gone - reached the end after 0 click(s).
+2026-12-13 19:59:49,487 [INFO] [UNICEF Lebanon] Collected 14 unique press-release link(s).
+2026-12-13 19:59:49,497 [INFO] [UNICEF Lebanon] Done. 0 new article(s) saved to UNICEF_Lebanon.xlsx.
+2026-12-13 19:59:49,856 [INFO] === UNIDO ===
+2026-12-13 19:59:49,927 [WARNING] robots.txt at https://www.unido.org/robots.txt returned HTTP 403 - treating as unrestricted.
+2026-12-13 19:59:50,000 [INFO] [UNIDO] Listing page 1: https://www.unido.org/news
+2026-12-13 19:59:50,049 [WARNING] HTTP 403 for https://www.unido.org/news
+2026-12-13 19:59:50,049 [INFO] [www.unido.org] Page looks JS-rendered / static fetch was thin for this URL - retrying with headless Chrome.
+2026-12-13 19:59:50,061 [INFO] ====== WebDriver manager ======
+2026-12-13 19:59:50,097 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 19:59:54,794 [WARNING] [UNIDO] Listing page returned a bot/CAPTCHA/error screen instead of real content: https://www.unido.org/news - stopping.
+2026-12-13 19:59:54,962 [INFO] [UNIDO] Done. 0 new article(s) saved to UNIDO.xlsx.
+2026-12-13 19:59:55,344 [INFO] === UNIFIL ===
+2026-12-13 19:59:55,933 [INFO] [UNIFIL] Listing page 1: https://unifil.unmissions.org/en/press-releases
+2026-12-13 19:59:56,265 [INFO] [UNIFIL] (static) Found 10 candidate links (0 new).
+2026-12-13 19:59:57,792 [INFO] [UNIFIL] Listing page 2: https://unifil.unmissions.org/en/press-releases?block_config_key=block_3.JsGIVrKo3KdGjyCA1R4JGDXjWdCYCPmJiRnyhy0zSx0&page=1
+2026-12-13 20:00:01,138 [INFO] [UNIFIL] (static) Found 10 candidate links (0 new).
+2026-12-13 20:00:01,161 [INFO] [UNIFIL] 2 listing page(s) in a row with nothing new - older pages were already scraped, stopping (incremental mode).
+2026-12-13 20:00:01,184 [INFO] [UNIFIL] Done. 0 new article(s) saved to UNIFIL.xlsx.
+2026-12-13 20:00:01,475 [INFO] === UNRWA ===
+2026-12-13 20:00:01,609 [INFO] [UNRWA] Listing page 1: https://reliefweb.int/updates?advanced-search=%28S1484%29_%28C137%29
+2026-12-13 20:00:02,408 [INFO] [UNRWA] (static) Found 20 candidate links (0 new).
+2026-12-13 20:00:03,935 [INFO] [UNRWA] Listing page 2: https://reliefweb.int/updates?advanced-search=%28S1484%29_%28C137%29&page=1
+2026-12-13 20:00:05,122 [INFO] [UNRWA] (static) Found 20 candidate links (0 new).
+2026-12-13 20:00:05,147 [INFO] [UNRWA] 2 listing page(s) in a row with nothing new - older pages were already scraped, stopping (incremental mode).
+2026-12-13 20:00:05,173 [INFO] [UNRWA] Done. 0 new article(s) saved to UNRWA.xlsx.
+2026-12-13 20:00:05,504 [INFO] === USAID / U.S. Embassy Lebanon ===
+2026-12-13 20:00:05,677 [INFO] [USAID / U.S. Embassy Lebanon] Listing page 1: https://lb.usembassy.gov/category/news/
+2026-12-13 20:00:05,705 [WARNING] HTTP 405 for https://lb.usembassy.gov/category/news/
+2026-12-13 20:00:05,705 [INFO] [lb.usembassy.gov] Page looks JS-rendered / static fetch was thin for this URL - retrying with headless Chrome.
+2026-12-13 20:00:05,716 [INFO] ====== WebDriver manager ======
+2026-12-13 20:00:05,752 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 20:00:11,528 [INFO] [USAID / U.S. Embassy Lebanon] (selenium) Found 9 candidate links (0 new).
+2026-12-13 20:00:13,089 [INFO] [USAID / U.S. Embassy Lebanon] Listing page 2: https://lb.usembassy.gov/category/news/page/2/
+2026-12-13 20:00:13,099 [WARNING] HTTP 405 for https://lb.usembassy.gov/category/news/page/2/
+2026-12-13 20:00:13,099 [INFO] [lb.usembassy.gov] Page looks JS-rendered / static fetch was thin for this URL - retrying with headless Chrome.
+2026-12-13 20:00:17,465 [INFO] [USAID / U.S. Embassy Lebanon] (selenium) Found 9 candidate links (0 new).
+2026-12-13 20:00:17,524 [INFO] [USAID / U.S. Embassy Lebanon] 2 listing page(s) in a row with nothing new - older pages were already scraped, stopping (incremental mode).
+2026-12-13 20:00:17,583 [INFO] [USAID / U.S. Embassy Lebanon] Done. 0 new article(s) saved to USAID_US_Embassy_Lebanon.xlsx.
+2026-12-13 20:00:17,952 [INFO] === United Nations in Lebanon ===
+2026-12-13 20:00:18,039 [INFO] [United Nations in Lebanon] Listing page 1: https://lebanon.un.org/en/press-centre/press-releases
+2026-12-13 20:00:18,235 [INFO] [United Nations in Lebanon] (static) Found 12 candidate links (0 new).
+2026-12-13 20:00:19,825 [INFO] [United Nations in Lebanon] Listing page 2: https://lebanon.un.org/en/press-centre/press-releases?page=1
+2026-12-13 20:00:20,631 [INFO] [United Nations in Lebanon] (static) Found 12 candidate links (0 new).
+2026-12-13 20:00:20,827 [INFO] [United Nations in Lebanon] 2 listing page(s) in a row with nothing new - older pages were already scraped, stopping (incremental mode).
+2026-12-13 20:00:20,914 [INFO] [United Nations in Lebanon] Done. 0 new article(s) saved to United_Nations_in_Lebanon.xlsx.
+2026-12-13 20:00:21,231 [INFO] === WFP ===
+2026-12-13 20:00:21,690 [INFO] [WFP] Listing page 1: https://www.wfp.org/news
+2026-12-13 20:00:21,965 [INFO] [WFP] (static) Found 25 candidate links (0 new).
+2026-12-13 20:00:23,618 [INFO] [WFP] Listing page 2: https://www.wfp.org/news?page=1
+2026-12-13 20:00:23,625 [WARNING] HTTP 202 for https://www.wfp.org/news?page=1
+2026-12-13 20:00:23,625 [INFO] [www.wfp.org] Page looks JS-rendered / static fetch was thin for this URL - retrying with headless Chrome.
+2026-12-13 20:00:23,636 [INFO] ====== WebDriver manager ======
+2026-12-13 20:00:23,673 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 20:00:28,367 [INFO] [WFP] (selenium) Found 25 candidate links (0 new).
+2026-12-13 20:00:28,517 [INFO] [WFP] 2 listing page(s) in a row with nothing new - older pages were already scraped, stopping (incremental mode).
+2026-12-13 20:00:28,668 [INFO] [WFP] Done. 0 new article(s) saved to WFP.xlsx.
+2026-12-13 20:00:29,071 [INFO] === WHO Lebanon ===
+2026-12-13 20:00:30,120 [INFO] [WHO Lebanon] Listing page 1: https://www.emro.who.int/lbn/lebanon-news/
+2026-12-13 20:00:32,400 [INFO] [WHO Lebanon] (static) Found 10 candidate links (0 new).
+2026-12-13 20:00:33,930 [INFO] [WHO Lebanon] Listing page 2: https://www.emro.who.int/lbn/lebanon-news/Page-2-10.html
+2026-12-13 20:00:35,360 [INFO] [WHO Lebanon] (static) Found 10 candidate links (0 new).
+2026-12-13 20:00:35,398 [INFO] [WHO Lebanon] 2 listing page(s) in a row with nothing new - older pages were already scraped, stopping (incremental mode).
+2026-12-13 20:00:35,424 [INFO] [WHO Lebanon] Done. 0 new article(s) saved to WHO_Lebanon.xlsx.
+2026-12-13 20:00:35,760 [INFO] === World Bank - Lebanon (custom Angular pager) ===
+2026-12-13 20:00:35,771 [INFO] ====== WebDriver manager ======
+2026-12-13 20:00:35,807 [INFO] Driver [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-12-13 20:00:56,835 [INFO] [World Bank - Lebanon] Listing page ? (loop 1): found 10 candidate links (0 new).
+2026-12-13 20:00:56,843 [INFO] [World Bank - Lebanon] No further pagination found after 1 page(s).
+2026-12-13 20:00:56,888 [INFO] [World Bank - Lebanon] Done. 0 new article(s) saved to World_Bank_Lebanon.xlsx.
