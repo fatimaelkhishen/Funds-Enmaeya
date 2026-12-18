@@ -1,12 +1,12 @@
 {
  "org": "Lebanese Presidency",
- "saved": 0,
- "links_found": 30,
- "attempted": 0,
+ "saved": 10,
+ "links_found": 45,
+ "attempted": 10,
  "challenges": 0,
  "fetch_failures": 0,
- "pages": 2,
+ "pages": 3,
  "status": "ok",
  "message": "",
- "finished_at": "2026-12-17T11:28:20.495110+00:00"
+ "finished_at": "2026-12-18T11:00:24.313477+00:00"
 }
