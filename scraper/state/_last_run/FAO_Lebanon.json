@@ -1,12 +1,12 @@
 {
  "org": "FAO Lebanon",
- "saved": 3,
- "links_found": 81,
- "attempted": 4,
- "challenges": 1,
+ "saved": 0,
+ "links_found": 41,
+ "attempted": 0,
+ "challenges": 0,
  "fetch_failures": 0,
- "pages": 4,
+ "pages": 2,
  "status": "ok",
  "message": "",
- "finished_at": "2026-12-19T10:29:03.241129+00:00"
+ "finished_at": "2026-12-20T10:38:31.081354+00:00"
 }

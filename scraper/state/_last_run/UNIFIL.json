@@ -1,12 +1,12 @@
 {
  "org": "UNIFIL",
- "saved": 1,
- "links_found": 30,
- "attempted": 1,
+ "saved": 0,
+ "links_found": 20,
+ "attempted": 0,
  "challenges": 0,
  "fetch_failures": 0,
- "pages": 3,
+ "pages": 2,
  "status": "ok",
  "message": "",
- "finished_at": "2026-12-19T10:47:53.718634+00:00"
+ "finished_at": "2026-12-20T10:57:03.327434+00:00"
 }
