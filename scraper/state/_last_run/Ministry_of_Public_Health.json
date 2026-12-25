@@ -1,12 +1,12 @@
 {
  "org": "Ministry of Public Health",
- "saved": 1,
- "links_found": 27,
- "attempted": 1,
+ "saved": 0,
+ "links_found": 18,
+ "attempted": 0,
  "challenges": 0,
  "fetch_failures": 0,
- "pages": 3,
+ "pages": 2,
  "status": "ok",
  "message": "",
- "finished_at": "2026-12-24T12:15:07.834573+00:00"
+ "finished_at": "2026-12-25T12:04:35.036999+00:00"
 }
