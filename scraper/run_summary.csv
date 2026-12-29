@@ -1,45 +1,45 @@
 ﻿run_at,site,status,new_articles,total_rows,minutes,note
-2026-12-28 14:14,AFD_Lebanon,NO NEW,0,21,0.1,nothing new since last run
-2026-12-28 14:14,EBRD,NO NEW,0,188,0.1,no article links found on the listing page
-2026-12-28 14:14,ESCWA,BLOCKED,0,287,0.1,listing page is a bot-challenge/error page
-2026-12-28 14:14,EU_Delegation_Lebanon,OK,2,1169,0.5,
-2026-12-28 14:14,European_Investment_Bank,NO NEW,0,2236,0.3,no article links found on the listing page
-2026-12-28 14:14,FAO_Lebanon,NO NEW,0,145,0.1,nothing new since last run
-2026-12-28 14:14,GIZ_Lebanon,NO NEW,0,25,0.3,nothing new since last run
-2026-12-28 14:14,ILO_Lebanon_Arab_States,NO NEW,0,347,0.2,nothing new since last run
-2026-12-28 14:14,IMF_Lebanon,NO NEW,0,212,0.4,nothing new since last run
-2026-12-28 14:14,IOM,NO NEW,0,394,0.2,nothing new since last run
-2026-12-28 14:14,Islamic_Development_Bank,NO NEW,0,1172,0.1,nothing new since last run
-2026-12-28 14:14,Lebanese_Presidency,OK,8,365,0.4,
-2026-12-28 14:14,Ministry_of_Agriculture,NO NEW,0,2697,0.2,nothing new since last run
-2026-12-28 14:14,Ministry_of_Culture,NO NEW,0,900,0.2,nothing new since last run
-2026-12-28 14:14,Ministry_of_Economy_and_Trade,BLOCKED,0,53,0.2,listing page is a bot-challenge/error page
-2026-12-28 14:14,Ministry_of_Education_and_Higher_Education,NO NEW,0,216,0.4,nothing new since last run
-2026-12-28 14:14,Ministry_of_Energy_and_Water,NO NEW,0,151,0.2,no article links found on the listing page
-2026-12-28 14:14,Ministry_of_Environment,NO NEW,0,9,0.2,no article links found on the listing page
-2026-12-28 14:14,Ministry_of_Finance,NO NEW,0,0,0.2,no article links found on the listing page
-2026-12-28 14:14,Ministry_of_Foreign_Affairs,CRASHED,0,222,5.2,exit code 1 - see the error above / scrape_log
-2026-12-28 14:14,Ministry_of_Industry,NO NEW,0,151,0.1,nothing new since last run
-2026-12-28 14:14,Ministry_of_Interior_and_Municipalities,OK,6,222,0.6,
-2026-12-28 14:14,Ministry_of_Justice,NO NEW,0,305,2.1,nothing new since last run
-2026-12-28 14:14,Ministry_of_Labor,BLOCKED,0,0,0.1,listing page is a bot-challenge/error page
-2026-12-28 14:14,Ministry_of_Public_Health,OK,2,4409,0.5,
-2026-12-28 14:14,Ministry_of_Public_Works_and_Transport,NO NEW,0,63,0.2,nothing new since last run
-2026-12-28 14:14,Ministry_of_Social_Affairs,ERROR,0,495,6.3,listing page could not be fetched
-2026-12-28 14:14,Ministry_of_Telecommunications_TRA,NO NEW,0,111,0.5,nothing new since last run
-2026-12-28 14:14,Ministry_of_Tourism,NO NEW,0,0,0.2,no article links found on the listing page
-2026-12-28 14:14,National_News_Agency,NO NEW,0,3010,0.1,no article links found on the listing page
-2026-12-28 14:14,ReliefWeb_OCHA,OK,5,3394,0.4,
-2026-12-28 14:14,UNDP_Lebanon,NO NEW,0,205,0.2,no article links found on the listing page
-2026-12-28 14:14,UNESCO_Lebanon,OK,1,2050,0.4,
-2026-12-28 14:14,UNFPA,NO NEW,0,387,0.0,nothing new since last run
-2026-12-28 14:14,UNHCR_Lebanon,NO NEW,0,63,0.1,no article links found on the listing page
-2026-12-28 14:14,UNICEF_Lebanon,NO NEW,0,23,0.0,nothing new since last run
-2026-12-28 14:14,UNIDO,OK,2,793,0.7,
-2026-12-28 14:14,UNIFIL,NO NEW,0,238,0.1,nothing new since last run
-2026-12-28 14:14,UNRWA,NO NEW,0,104,0.1,nothing new since last run
-2026-12-28 14:14,USAID_US_Embassy_Lebanon,NO NEW,0,292,0.2,nothing new since last run
-2026-12-28 14:14,United_Nations_in_Lebanon,NO NEW,0,434,0.1,nothing new since last run
-2026-12-28 14:14,WFP,OK,1,713,0.4,
-2026-12-28 14:14,WHO_Lebanon,NO NEW,0,158,0.1,nothing new since last run
-2026-12-28 14:14,World_Bank_Lebanon,NO NEW,0,222,0.4,nothing new since last run
+2026-12-29 13:42,AFD_Lebanon,NO NEW,0,21,0.1,nothing new since last run
+2026-12-29 13:42,EBRD,OK,3,191,0.6,
+2026-12-29 13:42,ESCWA,OK,15,302,0.6,
+2026-12-29 13:42,EU_Delegation_Lebanon,OK,4,1173,0.7,
+2026-12-29 13:42,European_Investment_Bank,NO NEW,0,2236,0.3,no article links found on the listing page
+2026-12-29 13:42,FAO_Lebanon,NO NEW,0,145,0.2,nothing new since last run
+2026-12-29 13:42,GIZ_Lebanon,NO NEW,0,25,0.4,nothing new since last run
+2026-12-29 13:42,ILO_Lebanon_Arab_States,NO NEW,0,347,0.2,nothing new since last run
+2026-12-29 13:42,IMF_Lebanon,NO NEW,0,212,0.4,nothing new since last run
+2026-12-29 13:42,IOM,NO NEW,0,394,0.3,nothing new since last run
+2026-12-29 13:42,Islamic_Development_Bank,NO NEW,0,1172,0.1,nothing new since last run
+2026-12-29 13:42,Lebanese_Presidency,OK,3,368,0.3,
+2026-12-29 13:42,Ministry_of_Agriculture,NO NEW,0,2697,0.2,nothing new since last run
+2026-12-29 13:42,Ministry_of_Culture,NO NEW,0,900,0.2,nothing new since last run
+2026-12-29 13:42,Ministry_of_Economy_and_Trade,BLOCKED,0,53,0.2,listing page is a bot-challenge/error page
+2026-12-29 13:42,Ministry_of_Education_and_Higher_Education,NO NEW,0,216,0.3,nothing new since last run
+2026-12-29 13:42,Ministry_of_Energy_and_Water,NO NEW,0,151,0.2,no article links found on the listing page
+2026-12-29 13:42,Ministry_of_Environment,NO NEW,0,9,0.3,nothing new since last run
+2026-12-29 13:42,Ministry_of_Finance,NO NEW,0,0,0.2,no article links found on the listing page
+2026-12-29 13:42,Ministry_of_Foreign_Affairs,CRASHED,0,222,5.2,exit code 1 - see the error above / scrape_log
+2026-12-29 13:42,Ministry_of_Industry,NO NEW,0,151,0.1,nothing new since last run
+2026-12-29 13:42,Ministry_of_Interior_and_Municipalities,OK,2,224,0.4,
+2026-12-29 13:42,Ministry_of_Justice,NO NEW,0,305,0.1,nothing new since last run
+2026-12-29 13:42,Ministry_of_Labor,BLOCKED,0,0,0.1,listing page is a bot-challenge/error page
+2026-12-29 13:42,Ministry_of_Public_Health,NO NEW,0,4409,0.3,nothing new since last run
+2026-12-29 13:42,Ministry_of_Public_Works_and_Transport,NO NEW,0,63,0.2,nothing new since last run
+2026-12-29 13:42,Ministry_of_Social_Affairs,ERROR,0,495,6.3,listing page could not be fetched
+2026-12-29 13:42,Ministry_of_Telecommunications_TRA,NO NEW,0,111,0.4,nothing new since last run
+2026-12-29 13:42,Ministry_of_Tourism,ERROR,0,0,6.3,listing page could not be fetched
+2026-12-29 13:42,National_News_Agency,NO NEW,0,3010,0.1,no article links found on the listing page
+2026-12-29 13:42,ReliefWeb_OCHA,NO NEW,0,3394,0.2,nothing new since last run
+2026-12-29 13:42,UNDP_Lebanon,NO NEW,0,205,0.3,no article links found on the listing page
+2026-12-29 13:42,UNESCO_Lebanon,CRASHED,0,2050,0.1,exit code 1 - see the error above / scrape_log
+2026-12-29 13:42,UNFPA,NO NEW,0,387,0.0,nothing new since last run
+2026-12-29 13:42,UNHCR_Lebanon,NO NEW,0,63,0.2,no article links found on the listing page
+2026-12-29 13:42,UNICEF_Lebanon,NO NEW,0,23,0.0,nothing new since last run
+2026-12-29 13:42,UNIDO,BLOCKED,0,793,0.1,listing page is a bot-challenge/error page
+2026-12-29 13:42,UNIFIL,NO NEW,0,238,0.1,nothing new since last run
+2026-12-29 13:42,UNRWA,NO NEW,0,104,0.2,nothing new since last run
+2026-12-29 13:42,USAID_US_Embassy_Lebanon,NO NEW,0,292,0.2,nothing new since last run
+2026-12-29 13:42,United_Nations_in_Lebanon,NO NEW,0,434,0.1,nothing new since last run
+2026-12-29 13:42,WFP,NO NEW,0,713,0.1,nothing new since last run
+2026-12-29 13:42,WHO_Lebanon,NO NEW,0,158,0.1,nothing new since last run
+2026-12-29 13:42,World_Bank_Lebanon,NO NEW,0,222,0.4,nothing new since last run
