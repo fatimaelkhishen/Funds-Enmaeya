@@ -1,12 +1,12 @@
 {
  "org": "ESCWA",
- "saved": 15,
- "links_found": 62,
- "attempted": 15,
- "challenges": 0,
+ "saved": 0,
+ "links_found": 0,
+ "attempted": 0,
+ "challenges": 1,
  "fetch_failures": 0,
- "pages": 3,
- "status": "ok",
- "message": "",
- "finished_at": "2026-12-29T13:16:07.123423+00:00"
+ "pages": 1,
+ "status": "blocked",
+ "message": "listing page is a bot-challenge/error page",
+ "finished_at": "2026-12-30T12:29:42.974961+00:00"
 }
