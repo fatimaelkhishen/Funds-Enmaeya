@@ -1,12 +1,12 @@
 {
  "org": "UNIDO",
  "saved": 0,
- "links_found": 40,
+ "links_found": 0,
  "attempted": 0,
- "challenges": 0,
+ "challenges": 1,
  "fetch_failures": 0,
- "pages": 2,
- "status": "ok",
- "message": "",
- "finished_at": "2026-12-31T13:09:48.404078+00:00"
+ "pages": 1,
+ "status": "blocked",
+ "message": "listing page is a bot-challenge/error page",
+ "finished_at": "2027-01-01T13:41:00.899916+00:00"
 }

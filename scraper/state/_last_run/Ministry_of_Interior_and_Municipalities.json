@@ -1,12 +1,12 @@
 {
  "org": "Ministry of Interior and Municipalities",
- "saved": 4,
- "links_found": 48,
- "attempted": 4,
+ "saved": 0,
+ "links_found": 32,
+ "attempted": 0,
  "challenges": 0,
  "fetch_failures": 0,
- "pages": 3,
+ "pages": 2,
  "status": "ok",
  "message": "",
- "finished_at": "2026-12-31T13:00:57.163457+00:00"
+ "finished_at": "2027-01-01T13:31:46.605736+00:00"
 }
